@@ -1,0 +1,13 @@
+{
+  "itemGroup.minestuckcct": "Example Mod Tab",
+  "block.minestuckcct.example_block": "Example Block",
+  "item.minestuckcct.example_item": "Example Item",
+
+  "minestuckcct.configuration.title": "Minestuck CCTweaked Configs",
+  "minestuckcct.configuration.section.minestuckcct.common.toml": "Minestuck CCTweaked Configs",
+  "minestuckcct.configuration.section.minestuckcct.common.toml.title": "Minestuck CCTweaked Configs",
+  "minestuckcct.configuration.items": "Item List",
+  "minestuckcct.configuration.logDirtBlock": "Log Dirt Block",
+  "minestuckcct.configuration.magicNumberIntroduction": "Magic Number Text",
+  "minestuckcct.configuration.magicNumber": "Magic Number"
+}
